@@ -11,6 +11,7 @@ Google Play links to, and the `app-ads.txt` file that AdMob reads.
 | --- | --- | --- |
 | AdsWatcher | Site calculators, plus a star map of videos and achievements | [Privacy](https://danger-khan.github.io/adswatcher/privacy.html) · [Terms](https://danger-khan.github.io/adswatcher/terms.html) |
 | HSE Check | PPE roll call with photos, site checks, landslide watch and PDF reports | [Privacy](https://danger-khan.github.io/hse-check/privacy.html) |
+| WatchNext | Movie, TV and animation tracker (not released) | [Privacy](https://danger-khan.github.io/watchnext/privacy.html) · [Terms](https://danger-khan.github.io/watchnext/terms.html) |
 | Dumper Operator | Offline trip QR app for each driver | [Privacy](https://danger-khan.github.io/dumper-ticket/operator-privacy.html) |
 | Dumper Site Engineer | Offline app at the site exit: tickets and reports | [Privacy](https://danger-khan.github.io/dumper-ticket/site-privacy.html) |
 
@@ -22,6 +23,7 @@ Google Play links to, and the `app-ads.txt` file that AdMob reads.
 | `app-ads.txt` | AdMob publisher record. It must stay at the top level |
 | `adswatcher/` | AdsWatcher privacy policy and terms |
 | `hse-check/` | HSE Check privacy policy |
+| `watchnext/` | WatchNext privacy policy and terms (made from `WatchNext/src/legal.ts`) |
 | `dumper-ticket/` | Separate privacy policies for the two Dumper apps (`privacy.html` is the older joint one) |
 | `README.md` | This file |
 
