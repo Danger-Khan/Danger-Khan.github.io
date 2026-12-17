@@ -1,19 +1,243 @@
 <!DOCTYPE html>
 <!-- Author::ImaadUllahKhanYameen -->
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Apps by Imaad Ullah Khan Yameen</title><style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px;color:#1d2430}h1{line-height:1.2}a{color:#2b4fd0;word-break:break-word}</style></head><body>
-<h1>Apps by Imaad Ullah Khan Yameen</h1>
-<p><a href="/Brand-Website/">Danger Khan website: projects and posts</a></p>
-<h2>WatchNext</h2>
-<p>Keep track of movies, TV and animation. Not released yet.</p>
-<p><a href="watchnext/privacy.html">Privacy policy</a> · <a href="watchnext/terms.html">Terms of use</a></p>
-<h2>AdsWatcher</h2>
-<p>Idle tycoon game: build businesses, earn game coins and stars, unlock themes and awards. Coins and stars have no cash value. For adults aged 18 and over.</p>
-<p><a href="adswatcher/app/">Play in your browser</a> · <a href="adswatcher/privacy.html">Privacy policy</a> · <a href="adswatcher/terms.html">Terms of service</a></p>
-<h2>HSE Check</h2>
-<p>Daily PPE roll call with photos, landslide watch and PDF reports for building sites.</p>
-<p><a href="hse-check/privacy.html">Privacy policy</a></p>
-<h2>Dumper Ticket</h2>
-<p>Offline trip tickets for construction sites: Dumper Operator and Site Engineer apps.</p>
-<p><a href="dumper-ticket/operator-privacy.html">Dumper Operator privacy policy</a> · <a href="dumper-ticket/site-privacy.html">Dumper Site Engineer privacy policy</a></p>
-<p>Contact: yameenimaad@gmail.com</p>
-</body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Danger Khan Apps · Imaad Ullah Khan Yameen</title>
+<meta name="description" content="Android apps and web versions by Engr. Imaad Ullah Khan Yameen (Danger Khan): AdsWatcher, HSE Check, MarbleCheck, WatchNext and the Dumper Ticket apps, with their privacy policies and terms.">
+<meta name="author" content="Imaad Ullah Khan Yameen">
+<meta name="theme-color" content="#02040a">
+<link rel="canonical" href="https://danger-khan.github.io/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="brand/dragon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="brand/dragon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Danger Khan Apps">
+<meta property="og:title" content="Danger Khan Apps">
+<meta property="og:description" content="Android apps and web versions by Engr. Imaad Ullah Khan Yameen, with their privacy policies and terms.">
+<meta property="og:url" content="https://danger-khan.github.io/">
+<meta property="og:image" content="https://danger-khan.github.io/brand/dragon-192.png">
+<meta name="twitter:card" content="summary">
+<style>
+:root{
+  --void:#02040a;--navy:#081228;--indigo:#0f2149;--royal:#1b3b7c;
+  --blue:#2f7bff;--blue-btn:#1e5ce0;--ice:#7cc4ff;--violet:#7c3aed;--gold:#e8b04a;
+  --text:#eef4ff;--text2:#a9bfdf;--muted:#8199bd;--line:rgba(124,196,255,.16);
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{color-scheme:dark;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;font:16px/1.6 var(--sans);color:var(--text);background:var(--void);
+  background-image:
+    radial-gradient(900px 520px at 85% -10%,rgba(124,58,237,.22),transparent 60%),
+    radial-gradient(1000px 640px at 0% 0%,rgba(27,59,124,.55),transparent 62%),
+    linear-gradient(180deg,var(--navy) 0,var(--void) 720px);
+  background-repeat:no-repeat}
+a{color:var(--ice);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--ice);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--text);color:var(--void);padding:8px 12px;border-radius:8px;z-index:9}
+.skip:focus{left:12px}
+
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0}
+.brand{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none}
+.brand img{width:40px;height:40px;image-rendering:pixelated;filter:drop-shadow(0 0 10px rgba(47,123,255,.55))}
+.brand b{font-size:18px;letter-spacing:.06em;text-transform:uppercase}
+.brand small{display:block;font:12px/1.2 var(--mono);color:var(--muted);letter-spacing:.04em;text-transform:none}
+.nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px}
+.nav a{color:var(--text2);text-decoration:none}
+.nav a:hover{color:var(--text)}
+
+/* hero */
+.hero{padding:42px 0 30px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center}
+.eyebrow{font:13px/1.4 var(--mono);color:var(--ice);letter-spacing:.12em;text-transform:uppercase;margin:0 0 14px}
+h1{font-size:clamp(32px,5.2vw,54px);line-height:1.08;margin:0 0 16px;letter-spacing:-.01em}
+h1 span{background:linear-gradient(90deg,var(--ice),#b9a3ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:clamp(17px,2vw,19px);color:var(--text2);max-width:640px;margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:8px 10px;margin:22px 0 0;padding:0;list-style:none}
+.facts li{font-size:14px;color:var(--text2);border:1px solid var(--line);background:rgba(8,18,40,.6);padding:5px 12px;border-radius:999px}
+.mascot{width:168px;height:168px;image-rendering:pixelated;filter:drop-shadow(0 0 28px rgba(47,123,255,.45))}
+
+/* sections */
+section{padding:26px 0}
+h2{font-size:24px;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 20px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:12px;padding:20px;border:1px solid var(--line);border-radius:18px;
+  background:linear-gradient(180deg,rgba(15,33,73,.62),rgba(8,18,40,.55))}
+.card:hover{border-color:rgba(124,196,255,.38)}
+.head{display:flex;gap:14px;align-items:center}
+.icon{flex:none;width:56px;height:56px;border-radius:14px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.icon img{width:100%;height:100%;display:block}
+.mono{display:grid;place-items:center;font:800 18px/1 var(--sans);letter-spacing:.02em;color:#fff}
+h3{font-size:19px;margin:0;line-height:1.25}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
+.tag{font:12px/1.5 var(--mono);color:var(--text2);border:1px solid var(--line);border-radius:6px;padding:0 7px}
+.tag.soon{color:#ffd98f;border-color:rgba(232,176,74,.45)}
+.card p{margin:0;color:var(--text2);font-size:15.5px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px}
+.btn{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;text-decoration:none;color:#dbe8ff;
+  border:1px solid rgba(124,196,255,.3);border-radius:10px;padding:7px 12px;background:rgba(2,4,10,.35)}
+.btn:hover{border-color:var(--ice);color:#fff}
+.btn.primary{background:var(--blue-btn);border-color:var(--blue-btn);color:#fff}
+.btn.primary:hover{background:#2a6af0}
+.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.more a{display:block;text-decoration:none;color:var(--text);padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:rgba(8,18,40,.55)}
+.more a:hover{border-color:rgba(124,196,255,.4)}
+.more b{display:block;font-size:16px}
+.more span{color:var(--muted);font-size:14px}
+.note{border-left:3px solid var(--violet);padding:12px 16px;background:rgba(124,58,237,.09);border-radius:0 12px 12px 0;color:var(--text2);font-size:15px;margin:0}
+footer{margin-top:28px;border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media (max-width:640px){
+  .hero{grid-template-columns:1fr;padding-top:20px}
+  .mascot{display:none}
+  .nav{display:none}
+}
+@media (prefers-reduced-motion:no-preference){.card,.btn,.more a{transition:border-color .15s,background-color .15s,color .15s}}
+</style>
+</head>
+<body>
+<a class="skip" href="#apps">Skip to the apps</a>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./" aria-label="Danger Khan Apps, home">
+      <img src="brand/dragon-48.png" alt="" width="40" height="40">
+      <span><b>Danger Khan</b><small>apps · danger-khan.github.io</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#apps">Apps</a>
+      <a href="#policies">Policies</a>
+      <a href="/Brand-Website/">Website</a>
+      <a href="https://github.com/Danger-Khan">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Apps by Engr. Imaad Ullah Khan Yameen</p>
+        <h1>Useful apps for <span>sites, fieldwork</span> and downtime.</h1>
+        <p class="lede">Android apps for construction safety, field surveys and keeping track of what to watch, plus a small idle game. Each app's privacy policy and terms are on this site.</p>
+        <ul class="facts" aria-label="Made in">
+          <li>Peshawar, Pakistan</li>
+          <li>Offline-first work apps</li>
+          <li>No tracking in the work apps</li>
+          <li>A privacy policy for every app</li>
+        </ul>
+      </div>
+      <img class="mascot" src="brand/dragon-192.png" alt="Danger Khan pixel dragon mascot" width="168" height="168">
+    </div>
+
+    <section id="apps" aria-labelledby="apps-h">
+      <h2 id="apps-h">Apps</h2>
+      <p class="sub">Open a web version, or read what each app stores and the rules for using it.</p>
+      <div class="grid">
+
+        <article class="card">
+          <div class="head">
+            <div class="icon"><img src="adswatcher/app/icon.svg" alt="" width="56" height="56"></div>
+            <div><h3>AdsWatcher</h3>
+              <div class="tags"><span class="tag">Idle game</span><span class="tag">18+</span></div></div>
+          </div>
+          <p>Idle tycoon game: build businesses, earn game coins and stars, unlock themes and awards. Coins and stars have no cash value.</p>
+          <div class="links">
+            <a class="btn primary" href="adswatcher/app/">Play in your browser</a>
+            <a class="btn" href="adswatcher/privacy.html">Privacy policy</a>
+            <a class="btn" href="adswatcher/terms.html">Terms of service</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="head">
+            <div class="icon mono" style="background:linear-gradient(135deg,#1b6fd1,#0b4f96)" aria-hidden="true">HSE</div>
+            <div><h3>HSE Check</h3>
+              <div class="tags"><span class="tag">Site safety</span><span class="tag">On-device data</span></div></div>
+          </div>
+          <p>Daily PPE roll call with photos, site checks, landslide watch and PDF reports for building sites.</p>
+          <div class="links">
+            <a class="btn" href="hse-check/privacy.html">Privacy policy</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="head">
+            <div class="icon"><img src="marblecheck/app/icon-192.png" alt="" width="56" height="56"></div>
+            <div><h3>MarbleCheck</h3>
+              <div class="tags"><span class="tag">Field survey</span><span class="tag">GPS</span></div></div>
+          </div>
+          <p>Field records for the marble slurry study: places, GPS, photos and checklists, with optional upload for project members.</p>
+          <div class="links">
+            <a class="btn primary" href="marblecheck/app/">Open web version</a>
+            <a class="btn" href="marblecheck/privacy.html">Privacy policy</a>
+            <a class="btn" href="marblecheck/terms.html">Terms of use</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="head">
+            <div class="icon"><img src="watchnext/app/icon-192.png" alt="" width="56" height="56"></div>
+            <div><h3>WatchNext</h3>
+              <div class="tags"><span class="tag">Watchlist</span><span class="tag soon">Not released yet</span></div></div>
+          </div>
+          <p>Keep track of movies, TV and animation: your list, what you have watched, your ratings and notes.</p>
+          <div class="links">
+            <a class="btn primary" href="watchnext/app/">Try the web version</a>
+            <a class="btn" href="watchnext/privacy.html">Privacy policy</a>
+            <a class="btn" href="watchnext/terms.html">Terms of use</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="head">
+            <div class="icon mono" style="background:linear-gradient(135deg,#f0a31c,#b9620e)" aria-hidden="true">DO</div>
+            <div><h3>Dumper Operator</h3>
+              <div class="tags"><span class="tag">Construction</span><span class="tag">Offline</span></div></div>
+          </div>
+          <p>Trip QR tickets for each dumper driver. Works without internet, and nothing leaves the phone.</p>
+          <div class="links">
+            <a class="btn" href="dumper-ticket/operator-privacy.html">Privacy policy</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="head">
+            <div class="icon mono" style="background:linear-gradient(135deg,#d9822b,#7a3d0a)" aria-hidden="true">SE</div>
+            <div><h3>Dumper Site Engineer</h3>
+              <div class="tags"><span class="tag">Construction</span><span class="tag">Offline</span></div></div>
+          </div>
+          <p>The app at the site exit: scans the drivers' trip QRs, keeps every ticket and makes reports, all offline.</p>
+          <div class="links">
+            <a class="btn" href="dumper-ticket/site-privacy.html">Privacy policy</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="policies" aria-labelledby="pol-h">
+      <h2 id="pol-h">Privacy and terms</h2>
+      <p class="sub">The pages Google Play links to. Their addresses do not change.</p>
+      <p class="note">Each policy says what the app stores, where it is kept and how to delete it. When an app starts handling data differently, its policy is updated first and gets a new effective date. Questions: <a href="mailto:yameenimaad@gmail.com">yameenimaad@gmail.com</a></p>
+    </section>
+
+    <section aria-labelledby="more-h">
+      <h2 id="more-h">More from Danger Khan</h2>
+      <p class="sub">Projects, field notes and open-source tools.</p>
+      <div class="more">
+        <a href="/Brand-Website/"><b>Danger Khan website</b><span>Projects and field notes</span></a>
+        <a href="https://github.com/Danger-Khan/Atlas_A0"><b>AtlasA0</b><span>Print-ready and GIS-ready maps of Pakistan, open source</span></a>
+        <a href="https://github.com/Danger-Khan"><b>GitHub</b><span>All public code</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Engr. Imaad Ullah Khan Yameen · Peshawar, Pakistan</span>
+    <span>Contact: <a href="mailto:yameenimaad@gmail.com">yameenimaad@gmail.com</a></span>
+  </footer>
+</div>
+</body>
+</html>
